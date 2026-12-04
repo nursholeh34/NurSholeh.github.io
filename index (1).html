@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Nur Sholeh Setiawan | IT Support, Networking &amp; Laravel Developer</title>
+<meta name="description" content="Portfolio of Muhammad Nur Sholeh Setiawan, Informatics graduate from Jambi with experience in IT support, asset management and Laravel web development.">
+<meta name="theme-color" content="#1F4FB8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231F4FB8'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3EMN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EDF1F5; --surface:#FFFFFF; --ink:#101B2D; --muted:#53617A;
+  --rule:#C7D0DB; --blue:#1F4FB8; --blue-ink:#FFFFFF; --focus:#E39B00;
+  --head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --text:"Public Sans","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#0E1522; --surface:#152033; --ink:#E8EDF5; --muted:#9AA8BF; --rule:#2A3A55; --blue:#7FA6FF; --blue-ink:#0E1522}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.65 var(--text)}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:2px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header.top{border-bottom:1px solid var(--rule)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:1rem;padding-bottom:1rem;gap:1rem;flex-wrap:wrap}
+.brand{font:700 1.05rem var(--head);color:var(--ink);text-decoration:none}
+nav a{color:var(--muted);text-decoration:none;margin-left:1.25rem;font-size:.95rem}
+nav a:hover{color:var(--ink);text-decoration:underline}
+.hero{padding:4.5rem 0 3.5rem}
+.hero h1{font:700 clamp(2.4rem,7vw,4.6rem)/1.02 var(--head);letter-spacing:-.02em;margin:0 0 1.25rem;max-width:14ch}
+.hero p.lead{font-size:1.2rem;max-width:36rem;margin:0 0 1.75rem;color:var(--muted)}
+.hero p.lead strong{color:var(--ink);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.75rem 1.25rem;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--blue)}
+.btn.primary{background:var(--blue);color:var(--blue-ink)}
+.btn.primary:hover{filter:brightness(1.1)}
+.btn.ghost{color:var(--blue)}
+.btn.ghost:hover{background:var(--blue);color:var(--blue-ink)}
+.record{margin:3rem 0 0;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--rule);background:var(--surface)}
+.record div{padding:1rem 1.1rem;border-right:1px solid var(--rule)}
+.record div:last-child{border-right:0}
+.record dt{font-size:.85rem;color:var(--muted);margin:0 0 .15rem}
+.record dd{margin:0;font-weight:600}
+section{padding:3rem 0;border-top:1px solid var(--rule)}
+h2{font:700 1.8rem/1.2 var(--head);margin:0 0 1.75rem;letter-spacing:-.01em}
+.row{display:grid;grid-template-columns:12rem 1fr;gap:1rem 2rem;padding:1.5rem 0;border-bottom:1px solid var(--rule)}
+.row:first-of-type{padding-top:0}
+.row:last-child{border-bottom:0;padding-bottom:0}
+.row h3{font:600 1.25rem/1.3 var(--head);margin:0 0 .35rem}
+.row .meta{color:var(--muted);font-size:.95rem;margin:0}
+.row p{margin:.35rem 0 0;max-width:42rem}
+.row ul{margin:.6rem 0 0;padding-left:1.15rem;max-width:42rem}
+.row li{margin:.25rem 0}
+.tag{font-size:.9rem;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem 3rem;margin:0}
+.skills dt{font:600 1.05rem var(--head);margin-bottom:.25rem}
+.skills dd{margin:0;color:var(--muted);max-width:28rem}
+.contact p{max-width:34rem;margin:0 0 1.5rem}
+footer{border-top:1px solid var(--rule);padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem}
+@media (max-width:720px){
+  nav a:first-child{margin-left:0}
+  .hero{padding:3rem 0 2.5rem}
+  .record{grid-template-columns:1fr 1fr}
+  .record div:nth-child(2){border-right:0}
+  .record div:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+  .row{grid-template-columns:1fr}
+  .skills{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Muhammad Nur Sholeh Setiawan</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <h1>I keep IT running and build with Laravel.</h1>
+      <p class="lead">I’m an Informatics graduate in Jambi with 2+ years in <strong>IT support</strong> and <strong>asset management</strong>, plus hands-on projects in web development and network security.</p>
+      <div class="actions">
+        <a class="btn primary" href="#contact">Contact me</a>
+        <a class="btn ghost" href="Portfolio_Muhammad_Nur_Sholeh_Setiawan.pdf" download>Download portfolio (PDF)</a>
+      </div>
+      <dl class="record">
+        <div><dt>Based in</dt><dd>Jambi, Indonesia</dd></div>
+        <div><dt>Education</dt><dd>S1 Informatika, GPA 3.8</dd></div>
+        <div><dt>Experience</dt><dd>2+ years in IT</dd></div>
+        <div><dt>Looking for</dt><dd>IT Support, Network, Laravel</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <article class="row">
+        <div class="tag">Laravel 11, PHP 8.3, SQL</div>
+        <div>
+          <h3>Catering Marketplace Web App</h3>
+          <p>A web app with two portals: one where catering sellers manage their offerings, and one where office customers order catering.</p>
+          <ul>
+            <li>Delivered as full source code with the SQL database file.</li>
+            <li>Includes migrations and seed data, so it runs locally with one command.</li>
+          </ul>
+          <p><a href="https://github.com/nursholeh34/Aplikasi-Marketplace-Katering" target="_blank" rel="noopener">View the source on GitHub</a></p>
+        </div>
+      </article>
+      <article class="row">
+        <div class="tag">Laravel</div>
+        <div>
+          <h3>Digital Wedding Invitation</h3>
+          <p>I customized an open-source Laravel invitation site to match a client’s printed invitation, keeping the original design.</p>
+          <ul>
+            <li>Rewrote the event content and wording.</li>
+            <li>Added couple photos, automatic background music and a gift tab with bank details.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="row">
+        <div class="tag">Undergraduate research, CSE-CIC-IDS2018</div>
+        <div>
+          <h3>Network Anomaly Detection with Autoencoder + Random Forest</h3>
+          <p>Research proposal for an intrusion detection system that finds anomalies in network traffic by combining an Autoencoder with a Random Forest classifier.</p>
+          <ul>
+            <li>Compares Random Forest against the hybrid approach.</li>
+            <li>KNN, Decision Tree and XGBoost baselines are planned.</li>
+            <li>Status: proposal under supervisor review.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <article class="row">
+        <div class="tag">Feb 2026 – Oct 2026<br>Jambi</div>
+        <div>
+          <h3>Asset EOS Support</h3>
+          <p class="meta">Koperasi Karyawan PT Aplikanusa Lintasarta</p>
+          <ul>
+            <li>Managed recording, inventory and maintenance of devices and infrastructure (End of Service assets).</li>
+            <li>Tracked allocation and routine maintenance so devices were ready for field technical teams.</li>
+            <li>Prepared inventory reports and daily operational documentation.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="row">
+        <div class="tag">Apr 2024 – Jan 2026<br>Palembang</div>
+        <div>
+          <h3>IT Plant Supervisor</h3>
+          <p class="meta">PT SBA Wood Industries</p>
+          <ul>
+            <li>Monitored and troubleshot computers, network connections and IT equipment across the plant.</li>
+            <li>Maintained plant IT systems so daily operations ran smoothly.</li>
+            <li>Coordinated with production and other teams, following work procedures and safety rules.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="row">
+        <div class="tag">2021 – 2025</div>
+        <div>
+          <h3>S1 Informatika</h3>
+          <p class="meta">Universitas Dinamika Bangsa, GPA 3.8</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Technical support</dt><dd>Troubleshooting computers, networks and IT equipment; maintenance; documentation; asset inventory.</dd></div>
+        <div><dt>Networking</dt><dd>IP addressing, subnetting, Cisco Packet Tracer, Wireshark.</dd></div>
+        <div><dt>Linux and virtualization</dt><dd>Red Hat Enterprise Linux, basic shell scripting, VMware.</dd></div>
+        <div><dt>Database and web</dt><dd>MySQL (CRUD, JOIN, grouping, filtering, query optimization), phpMyAdmin, PHP (Laravel), HTML, CSS.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>I’m open to IT support, technical support, network and junior Laravel roles. Send me a message and I’ll reply as soon as I can.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:mnursholehsetiawan@gmail.com">mnursholehsetiawan@gmail.com</a>
+        <a class="btn ghost" href="https://wa.me/6285279301178" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <a class="btn ghost" href="https://github.com/nursholeh34" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Muhammad Nur Sholeh Setiawan. Jambi, Indonesia.</div>
+</footer>
+</body>
+</html>
